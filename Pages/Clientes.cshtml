@@ -1,0 +1,24 @@
+﻿@page
+@model RutasPractica.Pages.ClientesModel
+@{
+}
+<div class="container mt-4">
+    <h2 class="mb-3">Lista de Clientes</h2>
+
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>Nombre</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var cliente in Model.Clientes)
+            {
+                <tr>
+                    <td>@cliente</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
